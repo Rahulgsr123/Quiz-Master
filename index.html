@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="icon" href="https://png.pngtree.com/png-clipart/20230815/original/pngtree-quiz-banner-in-pop-art-style-picture-image_7953284.png" type="image/x-icon"> -->
+    <link rel="icon" href="https://static.vecteezy.com/system/resources/previews/011/054/799/non_2x/quiz-time-button-quiz-time-speech-bubble-quiz-time-text-web-template-illustration-vector.jpg" type="image/png" sizes="32x32" crossorigin="anonymous" width="1000">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Quiz Master</h1>
+            <p>Challenge yourself with our interactive quiz!</p>
+        </header>
+
+        <main>
+            <!-- Welcome Screen -->
+            <section id="welcome-screen" class="screen active">
+                <h2>Ready to Test Your Knowledge?</h2>
+                <p>Select your preferences below and click Start when you're ready.</p>
+                
+                <div class="quiz-settings">
+                    <div class="setting-group">
+                        <label for="category">Quiz Category:</label>
+                        <select id="category">
+                            <option value="any">Any Category</option>
+                            <option value="9">General Knowledge</option>
+                            <option value="18">Computers</option>
+                            <option value="21">Sports</option>
+                            <option value="23">History</option>
+                        </select>
+                    </div>
+                    
+                    <div class="setting-group">
+                        <label for="difficulty">Difficulty Level:</label>
+                        <select id="difficulty">
+                            <option value="any">Any Difficulty</option>
+                            <option value="easy">Easy</option>
+                            <option value="medium">Medium</option>
+                            <option value="hard">Hard</option>
+                        </select>
+                    </div>
+                    
+                    <div class="setting-group">
+                        <label for="question-count">Number of Questions:</label>
+                        <select id="question-count">
+                            <option value="5">5 Questions</option>
+                            <option value="10" selected>10 Questions</option>
+                            <option value="15">15 Questions</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <button id="start-btn" class="btn primary">Start Quiz</button>
+            </section>
+
+            <!-- Quiz Screen -->
+            <section id="quiz-screen" class="screen">
+                <div class="quiz-header">
+                    <div class="question-counter">
+                        Question <span id="current-question">1</span> of <span id="total-questions">10</span>
+                    </div>
+                    <div class="timer" id="timer">15s</div>
+                </div>
+                
+                <div class="question-container">
+                    <h3 id="question-text">Loading question...</h3>
+                    <div id="options-container" class="options">
+                        <!-- Options will be added by JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="navigation">
+                    <button id="prev-btn" class="btn secondary">Previous</button>
+                    <button id="next-btn" class="btn primary">Next Question</button>
+                </div>
+            </section>
+
+            <!-- Results Screen -->
+            <section id="results-screen" class="screen">
+                <h2>Quiz Complete!</h2>
+                
+                <div class="score-display">
+                    <div class="score-label">Your Score</div>
+                    <div class="score" id="final-score">0/10</div>
+                    <div class="percentage" id="percentage">0%</div>
+                </div>
+                
+                <div class="results-breakdown">
+                    <h3>Question Breakdown</h3>
+                    <div id="results-list">
+                        <!-- Results will be added by JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="feedback" id="feedback-message">
+                    <!-- Feedback will be added by JavaScript -->
+                </div>
+                
+                <button id="restart-btn" class="btn primary">Take Another Quiz</button>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
